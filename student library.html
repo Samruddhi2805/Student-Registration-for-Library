@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Library Registration</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f5e9dc; /* Light brownish shade */
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #6b4f3a; /* Brown tone */
+        }
+        .navbar-brand {
+            font-family: 'Roboto', sans-serif;
+            font-weight: 700;
+            font-size: 1.7rem;
+            color: #fff !important;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-image: url("library.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+
+        /* Overlay for transparency */
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(165, 120, 80, 0.4); /* Light brown overlay */
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            color: #fff;
+            padding: 0 20px;
+        }
+        .hero-content h1 {
+            font-weight: 700;
+            font-size: 2.7rem;
+            line-height: 1.4;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+        }
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+        }
+
+        .btn-register {
+            color: #fff;
+            background-color: #8b5e3c;
+            font-weight: bold;
+            border-radius: 25px;
+            padding: 12px 25px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+        .btn-register:hover {
+            background-color: #ffca3a;
+            color: #fff;
+        }
+
+        /* Registration Form */
+        #register {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.1);
+            margin-top: 50px;
+        }
+
+        /* Thank You Section */
+        #thankyou {
+            text-align: center;
+            background-color: #f5e9dc;
+            padding: 50px 20px;
+        }
+        #thankyou h2 {
+            color: #6b4f3a;
+            font-weight: bold;
+        }
+        #thankyou p {
+            font-size: 1.2rem;
+            color: #333;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #6b4f3a;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Library Registration</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>📚 Savitribai Phule Pune University Library.</h1>
+            <p>Your gateway to knowledge, research, and learning.</p>
+            <a href="#register" class="btn btn-register mt-3">Register Now</a>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="register" class="container my-5">
+        <h2 class="text-center mb-4" style="color:#6b4f3a;">Student Registration Form</h2>
+        <form class="row g-3" id="registrationForm">
+            <div class="col-md-6">
+                <input type="text" class="form-control" placeholder="Full Name" required>
+            </div>
+            <div class="col-md-6">
+                <input type="email" class="form-control" placeholder="Email Address" required>
+            </div>
+            <div class="col-md-6">
+                <input type="text" class="form-control" placeholder="Student ID" required>
+            </div>
+            <div class="col-md-6">
+                <input type="text" class="form-control" placeholder="Course / Branch" required>
+            </div>
+            <div class="col-12">
+                <textarea class="form-control" rows="4" placeholder="Address" required></textarea>
+            </div>
+            <div class="col-12 text-center">
+                <button type="submit" class="btn btn-register">Submit Registration</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- Thank You Section -->
+    <section id="thankyou">
+        <h2>🎉 Thank You for Registering!</h2>
+        <p>We’re excited to welcome you to our library. Start your journey of knowledge today!</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Savitribai Phule Pune University Library.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript to show alert on form submit -->
+    <script>
+        document.getElementById("registrationForm").addEventListener("submit", function(event) {
+            event.preventDefault(); // Prevent page reload
+            alert("🎉 Your information has been successfully registered!");
+            this.reset(); // Clear the form after submission
+        });
+    </script>
+</body>
+</html>
